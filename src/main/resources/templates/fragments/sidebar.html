@@ -1,0 +1,173 @@
+<!-- src/main/resources/templates/fragments/sidebar.html -->
+
+<div class="sidebar shadow"
+     id="sidebar">
+
+    <div class="sidebar-header">
+
+        <h4>
+            <i class="fa-solid fa-users"></i>
+            EMS
+        </h4>
+
+    </div>
+
+
+    <ul class="sidebar-menu">
+
+
+        <li>
+
+            <a th:href="@{/dashboard}">
+
+                <i class="fa-solid fa-gauge"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN + HR + EMPLOYEE -->
+
+        <li>
+
+            <a th:href="@{/employees}"
+               class="menu-link">
+
+                <i class="fa-solid fa-user-group"></i>
+
+                <span>
+                    Employees
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN ONLY -->
+
+        <li class="admin-menu">
+
+            <a th:href="@{/departments}">
+
+                <i class="fa-solid fa-building"></i>
+
+                <span>
+                    Departments
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN ONLY -->
+
+        <li class="admin-menu">
+
+            <a th:href="@{/roles}">
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <span>
+                    Roles
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN + HR + EMPLOYEE -->
+
+        <li>
+
+            <a th:href="@{/salary}">
+
+                <i class="fa-solid fa-money-bill"></i>
+
+                <span>
+                    Salary
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN + HR + EMPLOYEE -->
+
+        <li>
+
+            <a th:href="@{/attendance}">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <span>
+                    Attendance
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN + HR + EMPLOYEE -->
+
+        <li>
+
+            <a th:href="@{/payroll}">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                <span>
+                    Payroll
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <!-- ADMIN + HR + EMPLOYEE -->
+
+        <li>
+
+            <a th:href="@{/leave}">
+
+                <i class="fa-solid fa-calendar-minus"></i>
+
+                <span>
+                    Leave
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li class="mt-auto">
+
+            <button
+                    onclick="logout()"
+                    class="logout-btn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>
+                    Logout
+                </span>
+
+            </button>
+
+        </li>
+
+
+    </ul>
+
+</div>

@@ -1,0 +1,197 @@
+<!-- src/main/resources/templates/payroll/list.html -->
+
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/header :: head}">
+</head>
+
+
+<body>
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+</div>
+
+
+<div th:replace="~{fragments/sidebar :: sidebar}">
+</div>
+
+
+
+<div class="main-content">
+
+
+    <div class="container-fluid payroll-container">
+
+
+        <div class="payroll-header">
+
+
+            <div>
+
+                <h2 class="page-title">
+
+                    Payroll Management
+
+                </h2>
+
+
+                <p class="text-muted">
+
+                    Manage employee payroll records
+
+                </p>
+
+
+            </div>
+
+
+
+            <a th:href="@{/payroll/generate}"
+               class="btn btn-primary">
+
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                Generate Payroll
+
+
+            </a>
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="payroll-table">
+
+
+            <table class="table table-hover">
+
+
+                <thead>
+
+
+                <tr>
+
+
+                    <th>
+
+                        ID
+
+                    </th>
+
+
+                    <th>
+
+                        Employee
+
+                    </th>
+
+
+                    <th>
+
+                        Month
+
+                    </th>
+
+
+                    <th>
+
+                        Basic Salary
+
+                    </th>
+
+
+                    <th>
+
+                        Bonus
+
+                    </th>
+
+
+                    <th>
+
+                        Deduction
+
+                    </th>
+
+
+                    <th>
+
+                        Net Salary
+
+                    </th>
+
+
+                    <th>
+
+                        Status
+
+                    </th>
+
+
+                    <th>
+
+                        Actions
+
+                    </th>
+
+
+                </tr>
+
+
+                </thead>
+
+
+
+
+
+                <tbody id="payrollTableBody">
+
+
+                </tbody>
+
+
+
+
+            </table>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<div th:replace="~{fragments/footer :: footer}">
+</div>
+
+
+
+<script th:src="@{/js/api.js}">
+</script>
+
+<script th:src="@{/js/app.js}">
+</script>
+
+<script th:src="@{/js/payroll.js}">
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+/* src/main/resources/static/css/attendance.css */
+
+.attendance-container{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.attendance-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.attendance-table{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+
+
+.attendance-table table{
+
+    margin-bottom:0;
+
+}
+
+
+
+.attendance-table thead{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+}
+
+
+
+.attendance-table th{
+
+    padding:15px;
+
+    font-weight:600;
+
+}
+
+
+
+.attendance-table td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+
+
+.attendance-table tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+
+
+.attendance-form{
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.attendance-form label{
+
+    font-weight:600;
+
+}
+
+
+
+.status-badge{
+
+    padding:7px 15px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+.status-present{
+
+    background:#198754;
+
+    color:#ffffff;
+
+}
+
+
+
+.status-absent{
+
+    background:#dc3545;
+
+    color:#ffffff;
+
+}
+
+
+
+.status-leave{
+
+    background:#ffc107;
+
+    color:#212529;
+
+}
+
+
+
+.attendance-card{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.attendance-card .icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:25px;
+
+}
+
+
+
+.attendance-actions{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+
+.attendance-actions button{
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+@media(max-width:768px){
+
+
+    .attendance-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+
+    .attendance-table{
+
+        overflow-x:auto;
+
+    }
+
+}

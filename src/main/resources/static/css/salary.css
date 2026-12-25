@@ -1,0 +1,248 @@
+/* src/main/resources/static/css/salary.css */
+
+.salary-container{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.salary-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.salary-table{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+
+
+.salary-table table{
+
+    margin-bottom:0;
+
+}
+
+
+
+.salary-table thead{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+}
+
+
+
+.salary-table th{
+
+    padding:15px;
+
+    font-weight:600;
+
+}
+
+
+
+.salary-table td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+
+
+.salary-table tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+
+
+.salary-form{
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.salary-form label{
+
+    font-weight:600;
+
+}
+
+
+
+.salary-card{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.salary-card h3{
+
+    font-weight:700;
+
+    color:#198754;
+
+}
+
+
+
+.salary-summary{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:15px;
+
+    border-bottom:1px solid #dee2e6;
+
+}
+
+
+
+.salary-summary:last-child{
+
+    border-bottom:none;
+
+}
+
+
+
+.salary-amount{
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+
+
+.net-salary{
+
+    color:#198754;
+
+}
+
+
+
+.deduction{
+
+    color:#dc3545;
+
+}
+
+
+
+.bonus{
+
+    color:#0d6efd;
+
+}
+
+
+
+.salary-actions{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+
+.salary-actions button{
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .salary-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+
+    .salary-table{
+
+        overflow-x:auto;
+
+    }
+
+
+    .salary-summary{
+
+        flex-direction:column;
+
+        gap:5px;
+
+    }
+
+}

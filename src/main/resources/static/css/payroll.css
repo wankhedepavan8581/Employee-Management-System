@@ -1,0 +1,288 @@
+/* src/main/resources/static/css/payroll.css */
+
+.payroll-container{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.payroll-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.payroll-table{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+
+
+.payroll-table table{
+
+    margin-bottom:0;
+
+}
+
+
+
+.payroll-table thead{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+}
+
+
+
+.payroll-table th{
+
+    padding:15px;
+
+    font-weight:600;
+
+}
+
+
+
+.payroll-table td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+
+
+.payroll-table tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+
+
+.payroll-form{
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.payroll-form label{
+
+    font-weight:600;
+
+}
+
+
+
+.payroll-card{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.payroll-card h3{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#198754;
+
+}
+
+
+
+.payroll-summary{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #dee2e6;
+
+}
+
+
+
+.payroll-summary:last-child{
+
+    border-bottom:none;
+
+}
+
+
+
+.payroll-amount{
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+
+
+.payroll-net{
+
+    color:#198754;
+
+}
+
+
+
+.payroll-deduction{
+
+    color:#dc3545;
+
+}
+
+
+
+.payroll-status{
+
+    padding:7px 15px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+.status-paid{
+
+    background:#198754;
+
+    color:#ffffff;
+
+}
+
+
+
+.status-pending{
+
+    background:#ffc107;
+
+    color:#212529;
+
+}
+
+
+
+.status-failed{
+
+    background:#dc3545;
+
+    color:#ffffff;
+
+}
+
+
+
+.payroll-actions{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+
+.payroll-actions button{
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+
+@media(max-width:768px){
+
+
+    .payroll-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+
+    .payroll-table{
+
+        overflow-x:auto;
+
+    }
+
+
+
+    .payroll-summary{
+
+        flex-direction:column;
+
+        gap:5px;
+
+    }
+
+}

@@ -1,0 +1,265 @@
+/* src/main/resources/static/css/leave.css */
+
+.leave-container{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.leave-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.leave-table{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+
+
+.leave-table table{
+
+    margin-bottom:0;
+
+}
+
+
+
+.leave-table thead{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+}
+
+
+
+.leave-table th{
+
+    padding:15px;
+
+    font-weight:600;
+
+}
+
+
+
+.leave-table td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+
+
+.leave-table tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+
+
+.leave-form{
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.leave-form label{
+
+    font-weight:600;
+
+}
+
+
+
+.leave-card{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+.leave-status{
+
+    padding:7px 15px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+.leave-approved{
+
+    background:#198754;
+
+    color:#ffffff;
+
+}
+
+
+
+.leave-pending{
+
+    background:#ffc107;
+
+    color:#212529;
+
+}
+
+
+
+.leave-rejected{
+
+    background:#dc3545;
+
+    color:#ffffff;
+
+}
+
+
+
+.leave-actions{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+
+.leave-actions button{
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+.leave-summary{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:15px;
+
+    border-bottom:1px solid #dee2e6;
+
+}
+
+
+
+.leave-summary:last-child{
+
+    border-bottom:none;
+
+}
+
+
+
+.leave-count{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+
+
+.leave-info{
+
+    color:#6c757d;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .leave-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+    .leave-table{
+
+        overflow-x:auto;
+
+    }
+
+
+    .leave-summary{
+
+        flex-direction:column;
+
+        gap:5px;
+
+    }
+
+}

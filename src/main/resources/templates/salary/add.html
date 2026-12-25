@@ -1,0 +1,280 @@
+<!-- src/main/resources/templates/salary/add.html -->
+
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/header :: head}">
+</head>
+
+
+<body>
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+</div>
+
+
+<div th:replace="~{fragments/sidebar :: sidebar}">
+</div>
+
+
+
+<div class="main-content">
+
+
+    <div class="container-fluid">
+
+
+        <div class="salary-form">
+
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+
+                <div>
+
+                    <h2 class="page-title">
+
+                        Add Salary
+
+                    </h2>
+
+
+                    <p class="text-muted">
+
+                        Create employee salary details
+
+                    </p>
+
+
+                </div>
+
+
+
+                <a th:href="@{/salary}"
+                   class="btn btn-secondary">
+
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back
+
+
+                </a>
+
+
+            </div>
+
+
+
+
+
+            <form id="salaryForm">
+
+
+
+                <div class="row g-3">
+
+
+
+
+
+                    <div class="col-md-6">
+
+
+                        <label class="form-label">
+
+                            Employee
+
+                        </label>
+
+
+                        <select id="employee"
+                                class="form-select"
+                                required>
+
+
+                            <option value="">
+
+                                Select Employee
+
+                            </option>
+
+
+                        </select>
+
+
+                    </div>
+
+
+
+
+
+
+                    <div class="col-md-6">
+
+
+                        <label class="form-label">
+
+                            Basic Salary
+
+                        </label>
+
+
+                        <input type="number"
+                               id="basicSalary"
+                               class="form-control"
+                               placeholder="Enter basic salary"
+                               required>
+
+
+                    </div>
+
+
+
+
+
+
+                    <div class="col-md-6">
+
+
+                        <label class="form-label">
+
+                            Bonus
+
+                        </label>
+
+
+                        <input type="number"
+                               id="bonus"
+                               class="form-control"
+                               placeholder="Enter bonus">
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <div class="col-md-6">
+
+
+                        <label class="form-label">
+
+                            Deductions
+
+                        </label>
+
+
+                        <input type="number"
+                               id="deductions"
+                               class="form-control"
+                               placeholder="Enter deductions">
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <div class="col-md-6">
+
+
+                        <label class="form-label">
+
+                            Effective Date
+
+                        </label>
+
+
+                        <input type="date"
+                               id="effectiveDate"
+                               class="form-control"
+                               required>
+
+
+                    </div>
+
+
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <div class="mt-4">
+
+
+                    <button type="submit"
+                            class="btn btn-primary">
+
+
+                        <i class="fa-solid fa-save"></i>
+
+                        Save Salary
+
+
+                    </button>
+
+
+
+
+                    <a th:href="@{/salary}"
+                       class="btn btn-outline-secondary ms-2">
+
+
+                        Cancel
+
+
+                    </a>
+
+
+                </div>
+
+
+
+            </form>
+
+
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<div th:replace="~{fragments/footer :: footer}">
+</div>
+
+
+
+<script th:src="@{/js/api.js}">
+</script>
+
+<script th:src="@{/js/app.js}">
+</script>
+
+<script th:src="@{/js/salary.js}">
+</script>
+
+
+</body>
+
+</html>

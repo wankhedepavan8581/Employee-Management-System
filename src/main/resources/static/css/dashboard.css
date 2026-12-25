@@ -1,0 +1,314 @@
+/* src/main/resources/static/css/dashboard.css */
+
+body{
+    overflow-x:hidden;
+}
+
+
+/* MAIN LAYOUT */
+
+.main-content{
+
+    margin-left:260px;
+
+    padding:30px;
+
+    transition:0.3s ease;
+
+    min-height:calc(100vh - 70px);
+
+}
+
+
+/* SIDEBAR */
+
+.sidebar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:260px;
+
+    height:100vh;
+
+    background:#212529;
+
+    z-index:1000;
+
+    transition:0.3s ease;
+
+}
+
+
+.sidebar-header{
+
+    height:70px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+
+.sidebar-header h4{
+
+    margin:0;
+
+    font-weight:700;
+
+}
+
+
+.sidebar-menu{
+
+    list-style:none;
+
+    padding:20px 0;
+
+    margin:0;
+
+}
+
+
+.sidebar-menu li{
+
+    margin:5px 15px;
+
+}
+
+
+.sidebar-menu a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:#ffffff;
+
+    padding:12px 15px;
+
+    border-radius:8px;
+
+    transition:0.3s ease;
+
+}
+
+
+.sidebar-menu a:hover{
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+
+.sidebar-menu i{
+
+    width:20px;
+
+}
+
+
+.logout-btn{
+
+    width:100%;
+
+    border:none;
+
+    background:#dc3545;
+
+    color:white;
+
+    padding:12px 15px;
+
+    border-radius:8px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+/* NAVBAR */
+
+.navbar{
+
+    margin-left:260px;
+
+    transition:0.3s ease;
+
+}
+
+
+/* DASHBOARD CARDS */
+
+.dashboard-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+
+}
+
+
+.dashboard-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+.dashboard-card .icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:25px;
+
+}
+
+
+.dashboard-card h3{
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+
+.dashboard-card p{
+
+    color:#6c757d;
+
+    margin:0;
+
+}
+
+
+/* FOOTER */
+
+.footer{
+
+    margin-left:260px;
+
+    padding:15px;
+
+    background:white;
+
+    color:#6c757d;
+
+    transition:0.3s ease;
+
+}
+
+
+/* COLLAPSED SIDEBAR */
+
+.sidebar.collapsed{
+
+    width:80px;
+
+}
+
+
+.sidebar.collapsed span{
+
+    display:none;
+
+}
+
+
+.sidebar.collapsed + .main-content{
+
+    margin-left:80px;
+
+}
+
+
+.sidebar.collapsed ~ .navbar{
+
+    margin-left:80px;
+
+}
+
+
+.sidebar.collapsed ~ .footer{
+
+    margin-left:80px;
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        left:-260px;
+
+    }
+
+
+    .sidebar.active{
+
+        left:0;
+
+    }
+
+
+    .navbar{
+
+        margin-left:0;
+
+    }
+
+
+    .main-content{
+
+        margin-left:0;
+
+        padding:20px;
+
+    }
+
+
+    .footer{
+
+        margin-left:0;
+
+    }
+
+}

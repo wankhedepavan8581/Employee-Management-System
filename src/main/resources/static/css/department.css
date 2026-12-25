@@ -1,0 +1,198 @@
+/* src/main/resources/static/css/department.css */
+
+.department-container{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+.department-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+.department-table{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+}
+
+
+.department-table table{
+
+    margin-bottom:0;
+
+}
+
+
+.department-table thead{
+
+    background:#0d6efd;
+
+    color:#ffffff;
+
+}
+
+
+.department-table th{
+
+    padding:15px;
+
+    font-weight:600;
+
+}
+
+
+.department-table td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+
+.department-table tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+
+
+.department-form{
+
+    background:#ffffff;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+}
+
+
+.department-form label{
+
+    font-weight:600;
+
+}
+
+
+
+.department-card{
+
+    background:#ffffff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+
+}
+
+
+
+.department-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.department-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:25px;
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+
+
+.department-actions{
+
+    display:flex;
+
+    gap:8px;
+
+}
+
+
+
+.department-actions button{
+
+    width:35px;
+
+    height:35px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+@media(max-width:768px){
+
+    .department-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+
+    .department-table{
+
+        overflow-x:auto;
+
+    }
+
+}

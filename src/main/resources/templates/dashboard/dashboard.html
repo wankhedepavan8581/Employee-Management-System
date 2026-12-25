@@ -1,0 +1,412 @@
+<!-- src/main/resources/templates/dashboard/dashboard.html -->
+
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/header :: head}">
+</head>
+
+<body>
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+</div>
+
+
+<div th:replace="~{fragments/sidebar :: sidebar}">
+</div>
+
+
+
+<div class="main-content">
+
+
+    <div class="container-fluid">
+
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+
+
+            <div>
+
+                <h2 class="page-title">
+
+                    Dashboard
+
+                </h2>
+
+
+                <p class="text-muted">
+
+                    Welcome to Employee Management System
+
+                </p>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+        <div class="row g-4">
+
+
+
+            <!-- Employee Card -->
+
+
+            <div class="col-xl-3 col-md-6">
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+
+                        <div>
+
+
+                            <h3 id="employeeCount">
+
+                                0
+
+                            </h3>
+
+
+                            <p>
+
+                                Employees
+
+                            </p>
+
+
+                        </div>
+
+
+                        <div class="icon bg-primary text-white">
+
+
+                            <i class="fa-solid fa-users"></i>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+            <!-- Department Card -->
+
+
+            <div class="col-xl-3 col-md-6">
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+
+                        <div>
+
+
+                            <h3 id="departmentCount">
+
+                                0
+
+                            </h3>
+
+
+                            <p>
+
+                                Departments
+
+                            </p>
+
+
+                        </div>
+
+
+                        <div class="icon bg-success text-white">
+
+
+                            <i class="fa-solid fa-building"></i>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+            <!-- Attendance Card -->
+
+
+            <div class="col-xl-3 col-md-6">
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+
+                        <div>
+
+
+                            <h3 id="attendanceCount">
+
+                                0
+
+                            </h3>
+
+
+                            <p>
+
+                                Attendance
+
+                            </p>
+
+
+                        </div>
+
+
+                        <div class="icon bg-warning text-white">
+
+
+                            <i class="fa-solid fa-calendar-check"></i>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+
+            <!-- Payroll Card -->
+
+
+            <div class="col-xl-3 col-md-6">
+
+
+                <div class="dashboard-card">
+
+
+                    <div class="d-flex justify-content-between align-items-center">
+
+
+                        <div>
+
+
+                            <h3 id="payrollCount">
+
+                                0
+
+                            </h3>
+
+
+                            <p>
+
+                                Payroll
+
+                            </p>
+
+
+                        </div>
+
+
+                        <div class="icon bg-danger text-white">
+
+
+                            <i class="fa-solid fa-money-bill"></i>
+
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+        <div class="row mt-5">
+
+
+
+            <div class="col-lg-8">
+
+
+                <div class="card p-4">
+
+
+                    <h5 class="mb-3">
+
+                        Recent Activities
+
+                    </h5>
+
+
+
+                    <div id="recentActivities">
+
+
+                        <p class="text-muted">
+
+                            No recent activities available.
+
+                        </p>
+
+
+                    </div>
+
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+            <div class="col-lg-4">
+
+
+                <div class="card p-4">
+
+
+                    <h5 class="mb-3">
+
+                        Quick Actions
+
+                    </h5>
+
+
+
+                    <div class="d-grid gap-2">
+
+
+                        <a th:href="@{/employees}"
+                           class="btn btn-primary">
+
+
+                            <i class="fa-solid fa-user-plus"></i>
+
+                            Manage Employees
+
+
+                        </a>
+
+
+
+                        <a th:href="@{/attendance}"
+                           class="btn btn-success">
+
+
+                            <i class="fa-solid fa-calendar"></i>
+
+                            Attendance
+
+
+                        </a>
+
+
+
+                        <a th:href="@{/payroll}"
+                           class="btn btn-warning">
+
+
+                            <i class="fa-solid fa-file-invoice"></i>
+
+                            Payroll
+
+
+                        </a>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<div th:replace="~{fragments/footer :: footer}">
+</div>
+
+
+
+<script th:src="@{/js/api.js}"></script>
+
+<script th:src="@{/js/app.js}"></script>
+
+<script th:src="@{/js/dashboard.js}"></script>
+
+
+</body>
+
+</html>

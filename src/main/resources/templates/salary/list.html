@@ -1,0 +1,169 @@
+<!-- src/main/resources/templates/salary/list.html -->
+
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/header :: head}">
+</head>
+
+
+<body>
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+</div>
+
+
+<div th:replace="~{fragments/sidebar :: sidebar}">
+</div>
+
+
+
+<div class="main-content">
+
+
+    <div class="container-fluid salary-container">
+
+
+        <div class="salary-header">
+
+
+            <div>
+
+                <h2 class="page-title">
+
+                    Salary Management
+
+                </h2>
+
+
+                <p class="text-muted">
+
+                    Manage employee salaries
+
+                </p>
+
+
+            </div>
+
+
+
+            <a th:href="@{/salary/add}"
+               class="btn btn-primary">
+
+
+                <i class="fa-solid fa-money-bill"></i>
+
+                Add Salary
+
+
+            </a>
+
+
+        </div>
+
+
+
+
+
+
+        <div class="salary-table">
+
+
+            <table class="table table-hover">
+
+
+                <thead>
+
+                <tr>
+
+
+                    <th>
+                        ID
+                    </th>
+
+
+                    <th>
+                        Employee
+                    </th>
+
+
+                    <th>
+                        Basic Salary
+                    </th>
+
+
+                    <th>
+                        Bonus
+                    </th>
+
+
+                    <th>
+                        Deductions
+                    </th>
+
+
+                    <th>
+                        Net Salary
+                    </th>
+
+
+                    <th>
+                        Effective Date
+                    </th>
+
+
+                    <th>
+                        Actions
+                    </th>
+
+
+                </tr>
+
+
+                </thead>
+
+
+
+
+                <tbody id="salaryTableBody">
+
+
+                </tbody>
+
+
+
+            </table>
+
+
+        </div>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<div th:replace="~{fragments/footer :: footer}">
+</div>
+
+
+
+<script th:src="@{/js/api.js}">
+</script>
+
+<script th:src="@{/js/app.js}">
+</script>
+
+<script th:src="@{/js/salary.js}">
+</script>
+
+
+</body>
+
+</html>

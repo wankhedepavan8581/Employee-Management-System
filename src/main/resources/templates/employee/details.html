@@ -1,0 +1,277 @@
+<!-- src/main/resources/templates/employee/details.html -->
+
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/header :: head}">
+</head>
+
+
+<body>
+
+
+<div th:replace="~{fragments/navbar :: navbar}">
+</div>
+
+
+<div th:replace="~{fragments/sidebar :: sidebar}">
+</div>
+
+
+
+<div class="main-content">
+
+
+    <div class="container-fluid">
+
+
+        <div class="employee-details-card">
+
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+
+
+                <div>
+
+                    <h2 class="page-title">
+
+                        Employee Details
+
+                    </h2>
+
+
+                    <p class="text-muted">
+
+                        View complete employee information
+
+                    </p>
+
+
+                </div>
+
+
+
+                <a th:href="@{/employees}"
+                   class="btn btn-secondary">
+
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Back
+
+
+                </a>
+
+
+            </div>
+
+
+
+
+
+
+            <div class="row">
+
+
+
+                <div class="col-md-4 text-center">
+
+
+                    <img th:src="@{/images/avatar.png}"
+                         class="employee-avatar mb-3"
+                         style="width:120px;height:120px;">
+
+
+
+                    <h4 id="employeeName">
+
+                        Employee Name
+
+                    </h4>
+
+
+                    <span class="badge bg-success"
+                          id="employeeStatus">
+
+                        Active
+
+                    </span>
+
+
+
+                </div>
+
+
+
+
+
+
+                <div class="col-md-8">
+
+
+
+                    <div class="employee-info">
+
+                        <strong>
+                            Employee ID
+                        </strong>
+
+                        <span id="employeeId">
+                            -
+                        </span>
+
+                    </div>
+
+
+
+
+                    <div class="employee-info">
+
+                        <strong>
+                            Email
+                        </strong>
+
+                        <span id="employeeEmail">
+                            -
+                        </span>
+
+                    </div>
+
+
+
+
+
+                    <div class="employee-info">
+
+                        <strong>
+                            Phone
+                        </strong>
+
+                        <span id="employeePhone">
+                            -
+                        </span>
+
+                    </div>
+
+
+
+
+
+                    <div class="employee-info">
+
+                        <strong>
+                            Department
+                        </strong>
+
+                        <span id="employeeDepartment">
+                            -
+                        </span>
+
+                    </div>
+
+
+
+
+
+                    <div class="employee-info">
+
+                        <strong>
+                            Role
+                        </strong>
+
+                        <span id="employeeRole">
+                            -
+                        </span>
+
+                    </div>
+
+
+
+
+
+                    <div class="employee-info">
+
+                        <strong>
+                            Joining Date
+                        </strong>
+
+                        <span id="employeeJoiningDate">
+                            -
+                        </span>
+
+                    </div>
+
+
+
+
+
+                    <div class="mt-4">
+
+
+                        <a id="editEmployeeBtn"
+                           class="btn btn-primary">
+
+
+                            <i class="fa-solid fa-pen"></i>
+
+                            Edit
+
+
+                        </a>
+
+
+
+                        <button id="deleteEmployeeBtn"
+                                class="btn btn-danger ms-2">
+
+
+                            <i class="fa-solid fa-trash"></i>
+
+                            Delete
+
+
+                        </button>
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+<div th:replace="~{fragments/footer :: footer}">
+</div>
+
+
+
+<script th:src="@{/js/api.js}">
+</script>
+
+<script th:src="@{/js/app.js}">
+</script>
+
+<script th:src="@{/js/employee.js}">
+</script>
+
+
+</body>
+
+</html>
